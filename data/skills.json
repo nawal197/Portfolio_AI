@@ -1,0 +1,146 @@
+[
+  {
+    "category": {
+      "fr": "Langages de programmation",
+      "en": "Programming Languages"
+    },
+    "items": [
+      "Python",
+      "R",
+      "SQL",
+      "Java",
+      "C",
+      "JavaScript",
+      "TypeScript",
+      "PHP",
+      "JEE"
+    ]
+  },
+  {
+    "category": {
+      "fr": "Data Science & Machine Learning",
+      "en": "Data Science & Machine Learning"
+    },
+    "items": [
+      "Scikit-Learn",
+      "Pandas",
+      "NumPy",
+      "Feature Engineering",
+      "Évaluation de modèles",
+      "Gestion du déséquilibre",
+      "MLOps",
+      "ETL"
+    ]
+  },
+  {
+    "category": {
+      "fr": "Deep Learning & IA",
+      "en": "Deep Learning & AI"
+    },
+    "items": [
+      "TensorFlow",
+      "PyTorch",
+      "CNN",
+      "Transformers",
+      "NLP",
+      "Computer Vision",
+      "GANs",
+      "Transfer Learning",
+      "Réseaux de neurones (MLP, LSTM)",
+      "Modélisation prédictive"
+    ]
+  },
+  {
+    "category": {
+      "fr": "IA Générative & LLMs",
+      "en": "Generative AI & LLMs"
+    },
+    "items": [
+      "RAG",
+      "Fine-Tuning",
+      "Prompt Engineering",
+      "LangChain"
+    ]
+  },
+  {
+    "category": {
+      "fr": "Recherche Opérationnelle & Modélisation",
+      "en": "Operations Research & Modeling"
+    },
+    "items": [
+      "Optimisation",
+      "Simulation",
+      "Théorie des files d'attente",
+      "Modélisation stochastique"
+    ]
+  },
+  {
+    "category": {
+      "fr": "Data Visualization",
+      "en": "Data Visualization"
+    },
+    "items": [
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Power BI",
+      "Streamlit"
+    ]
+  },
+  {
+    "category": {
+      "fr": "Frontend Development",
+      "en": "Frontend Development"
+    },
+    "items": [
+      "React",
+      "Next.js",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "category": {
+      "fr": "Bases de données",
+      "en": "Databases"
+    },
+    "items": [
+      "SQLite",
+      "MySQL",
+      "MongoDB"
+    ]
+  },
+  {
+    "category": {
+      "fr": "Modélisation & Conception",
+      "en": "Modeling & Design"
+    },
+    "items": [
+      "Merise",
+      "UML"
+    ]
+  },
+  {
+    "category": {
+      "fr": "Cloud & Services IA",
+      "en": "Cloud & AI Services"
+    },
+    "items": [
+      "Huawei Cloud",
+      "Microsoft Azure AI"
+    ]
+  },
+  {
+    "category": {
+      "fr": "Outils & Environnements",
+      "en": "Tools & Environments"
+    },
+    "items": [
+      "Docker",
+      "Git",
+      "Postman",
+      "JupyterLab",
+      "VS Code",
+      "IntelliJ IDEA"
+    ]
+  }
+]

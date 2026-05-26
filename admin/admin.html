@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="admin-header">
+      <h1 class="admin-title" data-i18n="admin_title">Admin Dashboard</h1>
+      <a href="../index.html" class="btn btn-secondary">Back to Portfolio</a>
+    </div>
+
+    <div class="admin-panel">
+      <h2 data-i18n="admin_add_project">Add Project</h2>
+      <form id="add-project-form">
+        <div class="form-group">
+          <label>Title (EN)</label>
+          <input type="text" id="proj-title-en" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label>Title (FR)</label>
+          <input type="text" id="proj-title-fr" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label>Category</label>
+          <input type="text" id="proj-category" class="form-control" placeholder="e.g. AI, Data Analysis" required>
+        </div>
+        <button type="submit" class="btn btn-primary">Save Project</button>
+      </form>
+
+      <div class="admin-list" id="admin-projects-list">
+        <!-- Dynamically populated -->
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/translations.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+[
+  {
+    "id": "projet-1",
+    "title": {
+      "fr": "Système de Question-Réponse en Darija (NLP / LLM)",
+      "en": "Q&A System in Darija (NLP / LLM)"
+    },
+    "description": {
+      "fr": "Développement d'un système de question-réponse en darija basé sur des données locales, intégrant le prétraitement des requêtes et une génération de réponses contextuelles via une approche RAG.",
+      "en": "Development of a Q&A system in Darija based on local data, integrating query preprocessing and contextual response generation via a RAG approach."
+    },
+    "technologies": ["Python", "NLP", "LLM", "RAG", "Chatbot"],
+    "category": "AI",
+    "date": {
+      "fr": "en cours",
+      "en": "ongoing"
+    },
+    "image": "assets/images/project1.jpg",
+    "github_link": "#"
+  },
+  {
+    "id": "projet-2",
+    "title": {
+      "fr": "Prédiction de la personnalité MBTI",
+      "en": "MBTI Personality Prediction"
+    },
+    "description": {
+      "fr": "Développement d'un système de classification MBTI à partir de données issues des réseaux sociaux, avec prétraitement, entraînement supervisé et déploiement web.",
+      "en": "Development of an MBTI classification system from social network data, with preprocessing, supervised training, and web deployment."
+    },
+    "technologies": ["Python", "Flask", "Streamlit", "scikit-learn", "NLP", "XGBoost", "Naive Bayes", "KNN"],
+    "category": "Data Analysis",
+    "date": {
+      "fr": "Janvier 2026",
+      "en": "January 2026"
+    },
+    "image": "assets/images/project2.jpg",
+    "github_link": "#"
+  },
+  {
+    "id": "projet-3",
+    "title": {
+      "fr": "Prédiction du prix de l'or par Deep Learning",
+      "en": "Gold Price Prediction using Deep Learning"
+    },
+    "description": {
+      "fr": "Développement d'un modèle ML/DL pour prédire le prix de l'or et générer des signaux d'achat/vente, avec collecte de données, analyse des actualités et intégration d'un modèle d'IA pour l'interprétation. Compétition Huawei Cloud.",
+      "en": "Development of an ML/DL model to predict gold prices and generate buy/sell signals, with data collection, news analysis, and AI model integration for interpretation. Huawei Cloud Competition."
+    },
+    "technologies": ["Python", "Deep Learning", "yfinance", "NLP", "News Analysis", "DeepSeek AI", "Time-Series Analysis"],
+    "category": "AI",
+    "date": {
+      "fr": "Décembre 2025",
+      "en": "December 2025"
+    },
+    "image": "assets/images/project3.jpg",
+    "github_link": "#"
+  },
+  {
+  "id": "projet-4",
+  "title": {
+    "fr": "Suppression de Masques et Super-Résolution d’Images par GAN",
+    "en": "Mask Removal and Image Super-Resolution using GANs"
+  },
+  "description": {
+    "fr": "Développement d’un système de restauration d’images basé sur des réseaux antagonistes génératifs (GANs) pour supprimer les masques faciaux et améliorer la résolution des images dégradées à l’aide de techniques avancées de Computer Vision et Deep Learning.",
+    "en": "Development of an image restoration system based on Generative Adversarial Networks (GANs) to remove facial masks and enhance the resolution of degraded images using advanced Computer Vision and Deep Learning techniques."
+  },
+  "technologies": [
+    "Python",
+    "PyTorch",
+    "TensorFlow",
+    "GANs",
+    "Computer Vision",
+    "Deep Learning",
+    "OpenCV",
+    "Image Processing"
+  ],
+  "category": "AI",
+  "date": {
+    "fr": "en cours",
+    "en": "ongoing"
+  },
+  "image": "assets/images/project4.jpg",
+  "github_link": "#"
+},
+{
+  "id": "projet-5",
+  "title": {
+    "fr": "Plateforme Marketplace – Gestion et Analyse des Ventes",
+    "en": "Marketplace Platform – Sales Management & Analytics"
+  },
+  "description": {
+    "fr": "Développement d’une plateforme marketplace multi-entreprises avec conception UML complète et API REST en Spring Boot, incluant la gestion des produits, des ventes et un tableau de bord analytique interactif.",
+    "en": "Development of a multi-company marketplace platform with complete UML design and REST API using Spring Boot, including product management, sales management, and an interactive analytics dashboard."
+  },
+  "technologies": [
+    "Java",
+    "Spring Boot",
+    "JPA/Hibernate",
+    "REST API",
+    "UML",
+    "React"
+  ],
+  "category": "Software Engineering",
+  "date": {
+    "fr": "Janvier 2026",
+    "en": "January 2026"
+  },
+  "image": "C:\\Users\\ichen\\Pictures\\portfolio\\temp-portfolio\\images\\JEE.png",
+  "github_link": "#"
+},
+{
+  "id": "projet-6",
+  "title": {
+    "fr": "Analyse des Ventes et Tableau de Bord Power BI",
+    "en": "Sales Analysis and Power BI Dashboard"
+  },
+  "description": {
+    "fr": "Développement d’un tableau de bord interactif pour l’analyse des ventes et le suivi des performances commerciales, intégrant le nettoyage des données, les KPI, les visualisations dynamiques et l’analyse des tendances afin d’aider à la prise de décision.",
+    "en": "Development of an interactive dashboard for sales analysis and business performance monitoring, integrating data cleaning, KPI tracking, dynamic visualizations, and trend analysis to support decision-making."
+  },
+  "technologies": [
+    "Power BI",
+    "Python",
+    "Pandas",
+    "SQL",
+    "Data Analysis",
+    "Data Visualization",
+    "Excel"
+  ],
+  "category": "Data Analysis",
+  "date": {
+    "fr": "2025",
+    "en": "2025"
+  },
+  "image": "assets/images/project6.jpg",
+  "github_link": "#"
+},
+{
+  "id": "projet-7",
+  "title": {
+    "fr": "Analyse des Données Spotify et Segmentation des Utilisateurs",
+    "en": "Spotify Data Analysis and User Segmentation"
+  },
+  "description": {
+    "fr": "Exploration, nettoyage et visualisation des données Spotify afin d’analyser les comportements des utilisateurs, identifier les préférences musicales et déterminer les segments cibles à travers des analyses statistiques et des tableaux de bord interactifs.",
+    "en": "Exploration, cleaning, and visualization of Spotify data to analyze user behavior, identify musical preferences, and determine target customer segments through statistical analysis and interactive dashboards."
+  },
+  "technologies": [
+    "Python",
+    "Pandas",
+    "NumPy",
+    "Power BI",
+    "Matplotlib",
+    "Seaborn",
+    "Data Cleaning",
+    "Data Visualization"
+  ],
+  "category": "Data Analysis",
+  "date": {
+    "fr": "2025",
+    "en": "2025"
+  },
+  "image": "assets/images/project7.jpg",
+  "github_link": "#"
+},
+{
+  "id": "projet-8",
+  "title": {
+    "fr": "Installation et Déploiement d’un Cluster Hadoop",
+    "en": "Hadoop Cluster Installation and Deployment"
+  },
+  "description": {
+    "fr": "Mise en place d’un cluster Hadoop composé de plusieurs machines virtuelles Linux pour le traitement de données volumineuses. Le projet inclut l’installation et la configuration de HDFS, le stockage de fichiers Big Data ainsi que l’exécution de programmes MapReduce pour l’analyse distribuée des données.",
+    "en": "Setup of a Hadoop cluster composed of multiple Linux virtual machines for large-scale data processing. The project includes HDFS installation and configuration, Big Data file storage, and execution of MapReduce programs for distributed data analysis."
+  },
+  "technologies": [
+    "Hadoop",
+    "HDFS",
+    "MapReduce",
+    "Big Data",
+    "Linux",
+    "Ubuntu",
+    "VirtualBox",
+    "Java"
+  ],
+  "category": "Big Data",
+  "date": {
+    "fr": "en cours",
+    "en": "ongoing"
+  },
+  "image": "assets/images/project8.jpg",
+  "github_link": "#"
+}
+]

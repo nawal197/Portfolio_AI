@@ -1,0 +1,42 @@
+[
+  {
+    "id": "exp-1",
+    "role": {
+      "fr": "Stage – Ingénierie Systèmes, Simulation & Data Analysis",
+      "en": "Internship – Systems Engineering, Simulation & Data Analysis"
+    },
+    "company": "NOVEC",
+    "location": "Sala El Jadida, Maroc",
+    "period": {
+      "fr": "Juillet 2024 – Août 2024",
+      "en": "July 2024 – August 2024"
+    },
+    "missions": {
+      "fr": [
+        "Participation à l’étude fonctionnelle et technique des systèmes d’ascenseurs hospitaliers dans le cadre d’un projet de centre hospitalier régional.",
+        "Analyse et modélisation des flux de trafic vertical afin d’optimiser la circulation des patients, du personnel médical et des équipements.",
+        "Utilisation de modèles de simulation et de théorie des files d’attente pour évaluer les performances des ascenseurs selon différents scénarios d’utilisation.",
+        "Étude des capacités, temps d’attente, fréquence des appels et dimensionnement des ascenseurs en fonction des besoins hospitaliers.",
+        "Contribution à l’analyse des données techniques et à la préparation de recommandations pour améliorer l’efficacité et la gestion du trafic.",
+        "Collaboration avec les équipes techniques sur les lots CFO/CFA et les équipements de transport vertical."
+      ],
+      "en": [
+        "Participated in the functional and technical study of hospital elevator systems as part of a regional hospital project.",
+        "Analyzed and modeled vertical traffic flows to optimize the movement of patients, medical staff, and equipment.",
+        "Used simulation models and queueing theory to evaluate elevator performance under different operational scenarios.",
+        "Studied elevator capacity, waiting times, call frequency, and sizing according to hospital requirements.",
+        "Contributed to technical data analysis and prepared recommendations to improve traffic efficiency and management.",
+        "Collaborated with technical teams working on electrical systems and vertical transportation equipment."
+      ]
+    },
+    "technologies": [
+      "Python",
+      "Simulation",
+      "Queueing Theory",
+      "Data Analysis",
+      "Modeling",
+      "Excel",
+      "Power BI"
+    ]
+  }
+]

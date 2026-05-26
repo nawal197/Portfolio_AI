@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Nawal ICHENE</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <style>
+    .contact-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6rem 1rem;
+    }
+
+    .contact-container {
+      width: 100%;
+      max-width: 700px;
+      background: var(--card-bg);
+      padding: 3rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      transition: 0.3s ease;
+    }
+
+    .contact-container:hover {
+      transform: translateY(-3px);
+    }
+
+    .contact-header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .contact-header h2 {
+      font-size: 2.3rem;
+      margin-bottom: 0.8rem;
+      color: var(--text-main);
+    }
+
+    .contact-header p {
+      color: var(--text-sec);
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.6rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.6rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.95rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-family: var(--font-main);
+      font-size: 0.95rem;
+      background: var(--main-bg);
+      color: var(--text-main);
+      transition: all 0.3s ease;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 140px;
+    }
+
+    .contact-btn {
+      width: 100%;
+      padding: 1rem;
+      border: none;
+      border-radius: 12px;
+      background: var(--primary);
+      color: white;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .contact-btn:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+    }
+
+    .contact-info {
+      margin-top: 2.5rem;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .contact-card {
+      background: var(--main-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem 1.5rem;
+      text-align: center;
+      min-width: 180px;
+    }
+
+    .contact-card h4 {
+      margin-bottom: 0.4rem;
+      color: var(--text-main);
+    }
+
+    .contact-card p,
+    .contact-card a {
+      color: var(--text-sec);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .contact-container {
+        padding: 2rem;
+      }
+
+      .contact-header h2 {
+        font-size: 1.9rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="nav-logo">NI.</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+      <li><a href="projects.html" data-i18n="nav_projects">Projects</a></li>
+      <li><a href="experience.html" data-i18n="nav_experience">Experience</a></li>
+      <li><a href="certifications.html" data-i18n="nav_certifications">Certifications</a></li>
+      <li><a href="contact.html" class="active" data-i18n="nav_contact">Contact</a></li>
+    </ul>
+
+    <button class="lang-switch" id="langToggle">FR</button>
+  </nav>
+
+  <main>
+    <section class="contact-section fade-in">
+
+      <div class="contact-container">
+
+        <div class="contact-header">
+          <h2 data-i18n="contact_title">Let's Work Together</h2>
+
+          <p data-i18n="contact_subtitle">
+            Interested in AI, Data Science, Automation or Software Engineering collaborations?
+            Feel free to reach out for projects, internships, research opportunities, or networking.
+          </p>
+        </div>
+
+        <form
+          action="#"
+          method="POST"
+          onsubmit="event.preventDefault(); alert('Message sent successfully!');"
+        >
+
+          <div class="form-group">
+            <label for="name" data-i18n="contact_name">Full Name</label>
+
+            <input
+              type="text"
+              id="name"
+              class="form-control"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email" data-i18n="contact_email">Email Address</label>
+
+            <input
+              type="email"
+              id="email"
+              class="form-control"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message" data-i18n="contact_message">Message</label>
+
+            <textarea
+              id="message"
+              class="form-control"
+              placeholder="Write your message..."
+              required
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="contact-btn"
+            data-i18n="contact_send"
+          >
+            Send Message
+          </button>
+
+        </form>
+
+        <div class="contact-info">
+
+          <div class="contact-card">
+            <h4>Email</h4>
+            <p>nawalichene20@gmail.com</p>
+          </div>
+
+          <div class="contact-card">
+            <h4>LinkedIn</h4>
+            <a href="#" target="_blank">linkedin.com/in/nawal</a>
+          </div>
+
+         
+        </div>
+
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="footer_text">
+      © 2026 ICHENE Nawal. All rights reserved.
+    </p>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/animations.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience - Nawal ICHENE</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .timeline {
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .timeline::after {
+      content: '';
+      position: absolute;
+      width: 4px;
+      background-color: var(--border);
+      top: 0;
+      bottom: 0;
+      left: 20px;
+      margin-left: -2px;
+      border-radius: 2px;
+    }
+    .timeline-item {
+      padding: 10px 40px;
+      position: relative;
+      background-color: inherit;
+      width: 100%;
+      margin-bottom: 2rem;
+    }
+    .timeline-item::after {
+      content: '';
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      right: -8px;
+      background-color: var(--card-bg);
+      border: 4px solid var(--primary);
+      top: 15px;
+      border-radius: 50%;
+      z-index: 1;
+      left: 12px;
+    }
+    .timeline-content {
+      padding: 20px 30px;
+      background-color: var(--card-bg);
+      position: relative;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border);
+    }
+    .timeline-content h3 {
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+    .timeline-date {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+    .timeline-company {
+      font-weight: 600;
+      color: var(--text-sec);
+      margin-bottom: 1rem;
+    }
+    .timeline-missions {
+      list-style-type: disc;
+      margin-left: 1.5rem;
+      color: var(--text-sec);
+    }
+    .timeline-missions li {
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo">NI.</div>
+    <ul class="nav-links">
+      <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+      <li><a href="projects.html" data-i18n="nav_projects">Projects</a></li>
+      <li><a href="experience.html" class="active" data-i18n="nav_experience">Experience</a></li>
+      <li><a href="certifications.html" data-i18n="nav_certifications">Certifications</a></li>
+      <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+    </ul>
+    <button class="lang-switch" id="langToggle">FR</button>
+  </nav>
+
+  <main>
+    <section class="container fade-in">
+      <h2 class="section-title" data-i18n="experience_title">Professional Experience</h2>
+      <div class="timeline" id="experience-timeline">
+        <!-- Dynamically populated -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="footer_text">© 2026 ICHENE Nawal. All rights reserved.</p>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/experience.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

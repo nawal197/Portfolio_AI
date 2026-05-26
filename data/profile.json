@@ -1,0 +1,93 @@
+{
+  "name": "ICHENE Nawal",
+  "title": {
+    "fr": "Data Analyst & Ingénieur IA",
+    "en": "Data Analyst & AI Engineer"
+  },
+  "contact": {
+    "phone": "+212643613792",
+    "email": "nawalichene20@gmail.com",
+    "address": "Rabat, Maroc",
+    "linkedin": "https://www.linkedin.com/in/nawal-ichene/",
+    "github": "https://github.com/nawal197"
+  },
+  "summary": {
+  "fr": "Ingénieure orientée Intelligence Artificielle, Data Science et automatisation intelligente, avec une expérience dans le développement de solutions basées sur le Machine Learning, le Deep Learning et les systèmes intelligents. Compétente dans l’analyse de données, la conception d’applications IA, l’automatisation des processus et le développement de pipelines de traitement de données. Expérience dans les projets NLP, Computer Vision, RAG, MLOps et simulation de systèmes complexes. Rigoureuse, autonome et orientée résolution de problèmes, avec une forte capacité d’adaptation aux environnements Agile et aux projets innovants.",
+  
+  "en": "AI, Data Science, and intelligent automation-oriented engineer with experience in developing solutions based on Machine Learning, Deep Learning, and intelligent systems. Skilled in data analysis, AI application development, process automation, and data pipeline engineering. Experienced in NLP, Computer Vision, RAG, MLOps, and complex system simulation projects. Rigorous, autonomous, and problem-solving oriented, with strong adaptability to Agile environments and innovative projects."
+},
+  "education": [
+    {
+      "degree": {
+        "fr": "Filière Informatique et Ingénierie des Données",
+        "en": "Computer Science and Data Engineering"
+      },
+      "school": "École Nationale des Sciences Appliquées de Khouribga (ENSA)",
+      "location": "Khouribga, Maroc",
+      "period": "2024 - présent"
+    },
+    {
+      "degree": {
+        "fr": "DEUG en Sciences Mathématiques et Informatique (SMI)",
+        "en": "DEUG in Mathematical Sciences and Computer Science (SMI)"
+      },
+      "school": "Faculté des Sciences de Rabat | Université Mohammed V",
+      "location": "Rabat, Maroc",
+      "period": "2022 - 2024"
+    },
+    {
+      "degree": {
+        "fr": "Baccalauréat International en Sciences Mathématiques (Filière Française)",
+        "en": "International Baccalaureate in Mathematical Sciences (French Stream)"
+      },
+      "school": "Lycée ABDELLAH CHAFCHAOUNI",
+      "location": "Témara, Maroc",
+      "period": "2021 - 2022"
+    }
+  ],
+  "interests": {
+    "fr": ["Impact social à travers la technologie", "Apprentissage interculturel", "Éducation non formelle"],
+    "en": ["Social impact through technology", "Intercultural learning", "Non-formal education"]
+  },
+  "languages": [
+    {
+      "name": { "fr": "Arabe", "en": "Arabic" },
+      "level": { "fr": "Langue maternelle", "en": "Native" }
+    },
+    {
+      "name": { "fr": "Français", "en": "French" },
+      "level": { "fr": "Courant", "en": "Fluent" }
+    },
+    {
+      "name": { "fr": "Anglais", "en": "English" },
+      "level": { "fr": "Courant", "en": "Fluent" }
+    }
+  ],
+  "soft_skills": {
+    "fr": ["Leadership", "Communication", "Sens des responsabilités", "Ponctualité", "Adaptabilité", "Travail en équipe"],
+    "en": ["Leadership", "Communication", "Sense of responsibility", "Punctuality", "Adaptability", "Teamwork"]
+  },
+  "extracurricular": [
+    {
+      "role": {
+        "fr": "Secrétaire Générale & Responsable des Relations Extérieures",
+        "en": "General Secretary & External Relations Manager"
+      },
+      "organization": "Codex Club"
+    },
+    {
+      "role": {
+        "fr": "Responsable Organisation & Logistique",
+        "en": "Organization & Logistics Manager"
+      },
+      "organization": "Dataverse 4.0"
+    },
+    {
+      "role": {
+        "fr": "Youth Worker en éducation non formelle",
+        "en": "Youth Worker in non-formal education"
+      },
+      "organization": "Programme d'échange international (Turquie)"
+    }
+  ]
+}

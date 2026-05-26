@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Google AI Certificate",
+    "issuer": "Google",
+    "date": "January 2026",
+    "image": "images_certif/Google AI course.jpeg",
+    "description": {
+      "fr": "Formation sur les concepts fondamentaux de l’intelligence artificielle et les applications pratiques de l’IA dans le cadre du programme Tech Pathways MENA.",
+      "en": "Training covering core concepts of Artificial Intelligence and practical AI applications as part of the Tech Pathways MENA program."
+    }
+  },
+  {
+    "title": "Data Warehousing and Data Integrity",
+    "issuer": "Northeastern University",
+    "date": "January 2026",
+    "image": "images_certif/Northeastern University logo.jpeg",
+    "description": {
+      "fr": "Certification portant sur l’entreposage de données, l’intégrité des données et les bonnes pratiques de gestion des systèmes décisionnels.",
+      "en": "Certification focused on data warehousing, data integrity, and best practices for decision-support systems."
+    }
+  },
+  {
+    "title": "Building Applications with Spring Boot and MVC Architecture",
+    "issuer": "Board Infinity",
+    "date": "January 2026",
+    "image": "images_certif/Building Applications with Spring Boot and MVC Architecture.jpeg",
+    "description": {
+      "fr": "Développement d’applications web avec Spring Boot, architecture MVC et intégration d’API REST.",
+      "en": "Development of web applications using Spring Boot, MVC architecture, and REST API integration."
+    }
+  },
+  {
+    "title": "Java Enterprise Edition",
+    "issuer": "LearnQuest",
+    "date": "January 2026",
+    "image": "images_certif/Java Enterprise Edition.jpeg",
+    "description": {
+      "fr": "Certification couvrant le développement d’applications Java Enterprise Edition et les architectures backend.",
+      "en": "Certification covering Java Enterprise Edition application development and backend architectures."
+    }
+  },
+  {
+    "title": "Huawei Cloud Competition – Top 50 Teams",
+    "issuer": "Huawei",
+    "date": "November 2025",
+    "image": "images_certif/Huawei Cloud Competition – Top 50 Teams.jpeg",
+    "description": {
+      "fr": "Sélection parmi les 50 meilleures équipes sur plus de 389 équipes dans une compétition Huawei Cloud portant sur le développement d’une solution innovante de Deep Learning pour la prédiction du prix de l’or.",
+      "en": "Selected among the Top 50 teams out of more than 389 teams in a Huawei Cloud competition focused on developing an innovative Deep Learning solution for gold price prediction."
+    }
+  },
+  {
+    "title": "Delivering Quality Work with Agility",
+    "issuer": "IBM",
+    "date": "November 2025",
+    "image": "images_certif/Delivering Quality Work with Agility.jpeg",
+    "description": {
+      "fr": "Certification professionnelle sur les méthodologies Agile, la qualité du travail et la gestion efficace des projets.",
+      "en": "Professional certification on Agile methodologies, work quality, and effective project management."
+    }
+  },
+  {
+    "title": "Machine Learning in Production (MLOps)",
+    "issuer": "DeepLearning.AI",
+    "date": "November 2025",
+    "image": "images_certif/Machine Learning in Production (MLOps).jpeg",
+    "description": {
+      "fr": "Formation sur le déploiement, la surveillance et la gestion des modèles de Machine Learning en environnement de production.",
+      "en": "Training focused on deploying, monitoring, and managing Machine Learning models in production environments."
+    }
+  },
+  {
+    "title": "Introduction to Power BI",
+    "issuer": "DataCamp",
+    "date": "November 2025",
+    "image": "images_certif/powerBI.png",
+    "description": {
+      "fr": "Introduction à l’analyse de données et à la création de tableaux de bord interactifs avec Microsoft Power BI.",
+      "en": "Introduction to data analysis and interactive dashboard creation using Microsoft Power BI."
+    }
+  },
+  {
+    "title": "Azure AI Essentials: Workloads and Machine Learning on Azure",
+    "issuer": "LinkedIn Learning",
+    "date": "November 2025",
+    "image": "images_certif/Azure AI Essentials.jpeg",
+    "description": {
+      "fr": "Formation sur les services Microsoft Azure AI et les charges de travail Machine Learning dans le cloud.",
+      "en": "Training on Microsoft Azure AI services and Machine Learning workloads in the cloud."
+    }
+  },
+  {
+    "title": "Elements of AI for Business",
+    "issuer": "MinnaLearn",
+    "date": "September 2025",
+    "image": "images_certif/Elements of AI for Business.jpeg",
+    "description": {
+      "fr": "Introduction aux concepts de l’intelligence artificielle et à leurs applications dans les environnements business.",
+      "en": "Introduction to Artificial Intelligence concepts and their applications in business environments."
+    }
+  },
+  {
+    "title": "Statistics for Data Science with Python",
+    "issuer": "Coursera",
+    "date": "July 2025",
+    "image": "images_certif/Statistiques pour la science des données avec Python.jpeg",
+    "description": {
+      "fr": "Formation en statistiques appliquées à la Data Science avec Python.",
+      "en": "Training in statistics applied to Data Science using Python."
+    }
+  },
+  {
+    "title": "Machine Learning Engineering for Production (MLOps) L2",
+    "issuer": "Coursera",
+    "date": "June 2025",
+    "image": "images_certif/INGÉNIERIE D'APPRENTISSAGE AUTOMATIQUE POUR LA PRODUCTION (MLOPS) L2.avif",
+    "description": {
+      "fr": "Certification avancée sur l’ingénierie Machine Learning pour les systèmes de production et les pipelines MLOps.",
+      "en": "Advanced certification on Machine Learning engineering for production systems and MLOps pipelines."
+    }
+  }
+]
